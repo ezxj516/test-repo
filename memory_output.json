@@ -1,0 +1,35 @@
+[
+  {
+    "scene_name": "我（AI）在和用户（地质勘查人员）讨论地质勘查项目的成本控制技术细节",
+    "message_ids": ["l0_agent:main:lobsterai:2b6305d3-a544-4877-8990-177798e173d9_1781240709229_0_1f85f5"],
+    "memories": [
+      {
+        "content": "The user (geological exploration personnel) provided detailed content on cost control for geological exploration projects, including core principles like 'stop if no ore is found, control if ore is found', subcontract management, and the applicability of downhole geophysical methods for different mineral types.",
+        "type": "episodic",
+        "priority": 85,
+        "source_message_ids": ["l0_agent:main:lobsterai:2b6305d3-a544-4877-8990-177798e173d9_1781240709229_0_1f85f5"],
+        "metadata": {
+          "activity_start_time": "2026-06-12T05:03:26.909Z",
+          "activity_end_time": "2026-06-12T05:03:26.909Z"
+        }
+      },
+      {
+        "content": "The user (geological exploration personnel) discussed the limitations of downhole geophysical methods for fluorite and gold deposits, explaining that these methods are ineffective for non-conductive, non-magnetic minerals without significant physical property differences.",
+        "type": "episodic",
+        "priority": 80,
+        "source_message_ids": ["l0_agent:main:lobsterai:2b6305d3-a544-4877-8990-177798e173d9_1781240709229_0_1f85f5"],
+        "metadata": {
+          "activity_start_time": "2026-06-12T05:03:26.909Z",
+          "activity_end_time": "2026-06-12T05:03:26.909Z"
+        }
+      },
+      {
+        "content": "The user (geological exploration personnel) is familiar with geological exploration techniques, cost control methods, and the specific applications and limitations of downhole geophysical methods in mineral exploration.",
+        "type": "persona",
+        "priority": 75,
+        "source_message_ids": ["l0_agent:main:lobsterai:2b6305d3-a544-4877-8990-177798e173d9_1781240709229_0_1f85f5"],
+        "metadata": {}
+      }
+    ]
+  }
+]
